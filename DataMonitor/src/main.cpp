@@ -10,8 +10,15 @@ static const std::string SAMPLES_PATH = "../../data/samples.json";
 static const std::string ORDERS_PATH  = "../../data/orders.json";
 
 int main() {
+    // 문자열 리터럴이 UTF-8로 컴파일되므로 콘솔 코드 페이지를 맞춰야 한글이 올바르게 출력된다.
+    // Windows 한국어 환경의 기본 코드 페이지는 CP949(EUC-KR)이므로 실행 전 chcp 65001 권장.
+    UINT prevCP = GetConsoleOutputCP();
     SetConsoleOutputCP(CP_UTF8);
     SetConsoleCP(CP_UTF8);
+    if (prevCP != CP_UTF8) {
+        std::cout << "[Notice] Console code page is not UTF-8 (65001).\n"
+                     "         If Korean text appears garbled, run 'chcp 65001' and restart.\n\n";
+    }
 
     SampleRepository sampleRepo(SAMPLES_PATH);
     OrderRepository  orderRepo(ORDERS_PATH);
