@@ -181,15 +181,15 @@ int filled = barWidth * percent / 100;
 
 ## 7. 구현 순서 (체크리스트)
 
-- [ ] 프로젝트 구조 생성 (솔루션, vcxproj)
-- [ ] nlohmann/json 헤더 추가
-- [ ] `data/samples.json`, `data/orders.json` 샘플 데이터 작성
-- [ ] `model/Sample.h`, `model/Order.h` (OrderStatus enum 포함)
-- [ ] `repository/SampleRepository` (JSON → vector<Sample>)
-- [ ] `repository/OrderRepository` (JSON → vector<Order>)
-- [ ] `monitor/MonitorController` (집계 로직)
-- [ ] `monitor/MonitorView` (콘솔 출력, ASCII 바)
-- [ ] `main.cpp` (메뉴 루프)
-- [ ] Google Test 프로젝트 + 단위 테스트 작성
-- [ ] 빌드 & 실행 확인
-- [ ] README.md 또는 실행 스크린샷 커밋
+- [x] 프로젝트 구조 생성 (솔루션, vcxproj)
+- [x] nlohmann/json 헤더 추가 (v3.11.3)
+- [x] `data/samples.json`, `data/orders.json` 샘플 데이터 작성
+- [x] `model/Sample.h`, `model/Order.h` (OrderStatus enum 포함)
+- [x] `repository/SampleRepository` (JSON → vector<Sample>)
+- [x] `repository/OrderRepository` (JSON → vector<Order>)
+- [x] `monitor/MonitorController` (집계 로직)
+- [x] `monitor/MonitorView` (콘솔 출력, ASCII 바, 한글 정렬 보정)
+- [x] `main.cpp` (메뉴 루프, UTF-8 콘솔 설정)
+- [x] Google Test 프로젝트 + 단위 테스트 작성 (6/6 통과)
+- [x] 빌드 & 실행 확인 (VS2026 v145, x64 Debug/Release)
+- [x] 구현 완료 커밋 이력 확인
