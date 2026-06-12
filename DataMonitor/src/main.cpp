@@ -1,5 +1,6 @@
 #include <iostream>
 #include <string>
+#include <windows.h>
 #include "repository/SampleRepository.h"
 #include "repository/OrderRepository.h"
 #include "monitor/MonitorController.h"
@@ -9,6 +10,9 @@ static const std::string SAMPLES_PATH = "../../data/samples.json";
 static const std::string ORDERS_PATH  = "../../data/orders.json";
 
 int main() {
+    SetConsoleOutputCP(CP_UTF8);
+    SetConsoleCP(CP_UTF8);
+
     SampleRepository sampleRepo(SAMPLES_PATH);
     OrderRepository  orderRepo(ORDERS_PATH);
 
